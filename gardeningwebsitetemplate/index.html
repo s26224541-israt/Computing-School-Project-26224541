@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<title>Random Damp Website</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css" />
+	<!--[if IE 7]>
+		<link rel="stylesheet" type="text/css" href="css/ie7.css" />
+	<![endif]-->
+	
+</head>
+<body>
+
+         <script>
+		 window.alert("Welcome to my Random Dump Funsies page!");
+		 </script>
+	<div id="page">
+		<div id="header">
+			<div>
+				<a href="index.html"><img src="images/logo.jpeg" alt="Logo" width=320 height=160></a>
+			</div>
+			<ul>
+				<li class="current"><a href="index.html"><span>Home</span></a></li>
+				<li><a href="organic.html"><span>Hobby Dumps</span></a></li>
+				<li><a href="tips.html"><span>Spilling the Tea</span></a></li>
+				<li><a href="blog.html"><span>Blog</span></a></li>
+				<li><a href="about.html"><span>About</span></a></li>
+				<li><a href="contact.html"><span>Contact</span></a></li>
+			</ul>
+		</div>
+		<div id="body">
+			<ul>
+				<li>
+					<h1><a href="organic.html">Hobby Dumps</a></h1>
+					<div>
+						<a href="organic.html"><img src="images/whimsy.jpeg" alt="Image" width=280 height=240/></a>
+					</div>
+					<span>Talking about my hobbies</span>
+					<p>So I do not really have a single stable hobby. 
+				I just start doing whatever seems the most exciting for the time and then move on to another hobby that looks fun.
+				The cycle goes on. Mostly I just doomscroll.
+				A few times I do stumble upon some kind of exciting hobby ideas in social media and get fixated on them. 
+				And no, i am not trying to be sigma or something.</p>
+				</li>
+				<li>
+					<h1><a href="tips.html">Spilling the Tea</a></h1>
+					<div>
+						<a href="tips.html"><img src="images/gloveideas.jpeg" alt="Image" width=280 height=240/></a>
+					</div>
+					<span>My Kpop obsession</span>
+					<p>When I was 15, I had a huge Stray Kids obsession.
+					I legit used to dream of getting rich and attend their concerts, even though my family would slime me for that lol.
+					Just so that I can talk to my idols in case I get lucky enough to meet them, I started learning Korean.
+					I learned to read Korean letters one day by learning the sounds of the letters on Duolingo.
+					However, when I got to the grammar part, I gave up. 
+					</p>
+				</li>
+				<li>
+					<h1><a href="index.html">Dump Gallery</a></h1>
+					<div>
+						<a href="index.html"><img src="images/whimsy.jpeg" alt="Image" width=280 height=240/></a>
+					</div>
+					<div>
+						<a href="index.html"><img src="images/horse.jpeg" alt="Image" width=280 height=240/></a>
+					</div>
+					<a href="index.html" class="readmore">Read more</a>
+				</li>
+			</ul>
+		</div>
+		
+		<div id="live-clock-box" style="background: #F26EB9;
+		padding: 12px 16px;
+		margin: 16px auto;
+		max-width: 420px;
+		border-radius: 10px;
+		text-align: center;
+		border: 2px solid #ff69b4;">
+	<strong>Current Time:</strong>
+	<span id="liveClock">--:--:--</span>
+</div>
+
+<script>
+	
+	function updateClock() {
+		var now = new Date();
+		document.getElementById("liveClock").innerText = now.toLocaleTimeString();
+	}
+	updateClock();
+	setInterval(updateClock, 1000);
+</script>
+
+<!-- Simple JS Comment Section -->
+<div id="comment-section" style="background: #F96697; padding: 16px; margin: 20px auto; max-width: 520px; border-radius: 10px; border: 2px solid #ff69b4;">
+	<h3 style="margin-top: 0; text-align: center;">Leave a Random Comment</h3>
+	<input type="text" id="commentAuthor" placeholder="Your name (optional)..." style="width: 100%; box-sizing: border-box; padding: 6px 10px; margin-bottom: 8px;" />
+	<textarea id="commentText" rows="3" placeholder="What do you like about my website?" style="width: 100%; box-sizing: border-box; padding: 6px 10px; margin-bottom: 8px;"></textarea>
+	<button type="button" onclick="addComment()" style="padding: 6px 14px; background: #ff69b4; color: white; border: none; border-radius: 5px; cursor: pointer;">Post Comment</button>
+
+	<div id="commentList" style="margin-top: 14px; text-align: left;"></div>
+</div>
+
+<script>
+	// (c) Custom JS function: reads user input and adds a comment to the page
+	function addComment() {
+		var authorInput = document.getElementById("commentAuthor");
+		var textInput = document.getElementById("commentText");
+		var list = document.getElementById("commentList");
+
+		var author = authorInput.value.trim();
+		var message = textInput.value.trim();
+
+		// Prevent empty comments
+		if (message === "") {
+			alert("Type a comment first!");
+			return;
+		}
+
+		if (author === "") {
+			author = "Anonymous Potato";
+		}
+
+		// Create a new comment card safely using textContent
+		var item = document.createElement("div");
+		item.style.background = "#fff0f8";
+		item.style.padding = "8px 12px";
+		item.style.marginTop = "8px";
+		item.style.borderRadius = "6px";
+
+		var strong = document.createElement("strong");
+		strong.textContent = author + ": ";
+
+		var bodyText = document.createElement("span");
+		bodyText.textContent = message;
+
+		item.appendChild(strong);
+		item.appendChild(bodyText);
+		list.prepend(item);
+
+		// Clear the inputs after posting
+		textInput.value = "";
+	}
+</script>
+
+		<div id="footer">
+		
+			<div>
+				<h2>26224541-Israt</h2>
+				
+				<h3><a href="https://freewebsitetemplates.com/preview/gardeningwebsitetemplate/index.html" target="new">The og template</a></h3>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
